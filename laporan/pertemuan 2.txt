@@ -1,0 +1,6 @@
+Laporan praktikum ptik - ke 2
+topik: membuat repository, melacak perubahan,Branch, dan push
+Catatan:
+-menggunakan git init, git status, git add, git commit, dan git log --online
+-memeriksa perbedaan prubahan menggunaakan git dasar
+-memnghubungkna repository local ke GitHub dan melakukan git push.
